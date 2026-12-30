@@ -3,8 +3,8 @@
 #### 🌱 &nbsp;About
 
 - 🏡 &nbsp;From Singapore and currently based in London, UK
-- 💻 &nbsp;Currently working at [Braze](https://braze.com/) as a Senior Platform Engineer
-- ❤️ &nbsp;Passionate about configuration management, infrastructure-as-a-service, distributed systems, and cloud-native technologies
+- 💻 &nbsp;Currently working at [Braze](https://braze.com/) as a Senior Platform Engineer in the In-Memory Databases and Observability team
+- ❤️ &nbsp;Passionate about platform engineering, configuration management, distributed systems, and cloud-native technologies
 - 📷 &nbsp;Avid travel and outdoor photographer that freelances on the side, capturing moments based around landscapes, lifestyle, and adventure
 - 💼 &nbsp;Previously worked at [Monzo Bank](https://monzo.com/), [GoCardless](https://gocardless.com) and [Duffel](https://duffel.com)
 
