@@ -2,7 +2,7 @@
 
 #### 🌱 &nbsp;About
 
-- 🏡 &nbsp;A Singaporean currently based in London, UK
+- 🏡 &nbsp;Originally from Singapore and currently based in London, UK
 - 💻 &nbsp;Currently working at [Braze](https://braze.com/) as a Senior Platform Engineer on the In-Memory Databases and Observability team
 - ❤️ &nbsp;Passionate about platform engineering, configuration management, distributed systems, and cloud-native technologies
 - 📷 &nbsp;Avid travel and outdoor photographer that freelances on the side, capturing moments based around landscapes, lifestyle, and adventure
